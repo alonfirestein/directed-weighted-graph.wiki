@@ -73,7 +73,7 @@ SP -> Shortest Path
 CSS -> Connected Components    
 CS -> Connected Component    
   
-**Note: The NetworkX library doesn't not have an equivalent of the connected component function, therefore will not be compared in that.*
+**Note: The NetworkX library does not have an equivalent of the connected component function, therefore will not be compared in that.*
 ##### Graphs on circle folder:
 ![Comparison2](https://user-images.githubusercontent.com/57404551/104229234-a8bee180-5454-11eb-96b3-2f0d5fd80a60.png)
   
