@@ -101,10 +101,7 @@ Log:   | Decimal:
 And so on...
 
 
-
-
-
-
+<p>&nbsp;</p>  
 
 Thanks for reading!   
     
