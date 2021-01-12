@@ -54,7 +54,7 @@ Below we will show an example for running several of the different algorithms:
  # All connected components in the graph:
  print(algo.connected_components())
 
- #Plotting the graph:
+ # Plotting the graph:
  algo.plot_graph()
 ```
   
