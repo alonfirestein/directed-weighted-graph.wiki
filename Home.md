@@ -17,6 +17,7 @@ These types of graphs include nodes without a geo position, nodes with a random 
 ## Algorithms:
 Given that all the graphs are directed and weighted, we needed to implement a function that solves the [Shortest Path Problem](https://en.wikipedia.org/wiki/Shortest_path_problem) and to find all the [strongly connected components](https://en.wikipedia.org/wiki/Strongly_connected_component). 
   
+Further information on each algorithm and its implementation is located as comments on in the code.  
 <p>&nbsp;</p>  
   
 - Save: Using the JSON library in python we were able to easily dump the graph data into a JSON format and save it.
