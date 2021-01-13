@@ -23,8 +23,8 @@ Further information on each algorithm and its implementation is located as comme
 - Save: Using the JSON library in python we were able to easily dump the graph data into a JSON format and save it.
 - Load: Using the JSON library in python we were able to load the graph from a JSON file (in a certain format) and replicate the graph and initialize it.
 - Shortest Path: Using Dijkstra's algorithm, we solved the shortest path problem in the graph in a precise and productive manner - returning a tuple containing both the sum weight of the traversal, and a list containing all the nodes visited in the traversal.
-- Connected Component: 
-- Connected Components:
+- Connected Component: This function finds all the strongly connected nodes to id1. A node is strongly connected to id1 if it's possible to traverse between him and id1 and also the other way around, given that this is a directed weighted graph.
+- Connected Components: This function finds all the possible strongly connected components in the graph. A graph is said to be strongly connected if every vertex is reachable from every other vertex.
 - Plot Graph: Using the Matplotlib library, we created a method that plots the graph and shows it including the directed edges between the nodes.  
   
 **Additional small helper methods were created, such as generating a random position if a node doesn't have one, finding the x and y limits of the graph, and grabbing all the node positions in the graph.*
